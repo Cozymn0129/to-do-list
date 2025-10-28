@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./img/tasks.png">
+    <title>To-do List</title>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="header">
+            <img src="./img/tasks.png" alt="document" width="50" height="50">
+            <h2>Tasks</h2>
+        </div>
+        <ul>
+            <li><button type="button" class="filter" id="allTasks">All Tasks</button></li>
+            <li><button type="button" class="filter" id="high">🟥 High</button></li>
+            <li><button type="button" class="filter" id="medium">🟨 Medium</button></li>
+            <li><button type="button" class="filter" id="low">🟩 Low</button></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2 class="title">Tasks:</h2>
+        <ul class="task_list">
+            <li id="task_1" class="task high">
+                <input type="checkbox" class="task_check">
+                <div class="task_details">
+                    <input type="text" class="task_title" placeholder="What is your task?">
+                    <input type="text" class="task_description" placeholder="Write your task here.">
+                    <div class="date-priority">
+                        <input type="date" class="date">
+                        <select class="priority_select">
+                            <option value="high">High</option>
+                            <option value="mid">Medium</option>
+                            <option value="low" selected>Low</option>
+                        </select>
+                    </div>
+                    <h4></h4>
+                </div>
+            </li>
+            <li id="task_2" class="task high">
+                <input type="checkbox" class="task_check">
+                <div class="task_details">
+                    <input type="text" class="task_title" placeholder="What is your task?">
+                    <input type="text" class="task_description" placeholder="Write your task here.">
+                    <div class="date-priority">
+                        <input type="date" class="date">
+                        <select class="priority_select">
+                            <option value="high">High</option>
+                            <option value="mid">Medium</option>
+                            <option value="low" selected>Low</option>
+                        </select>
+                    </div>
+                    <h4></h4>
+                </div>
+            </li>
+            <li id="task_3" class="task mid">
+                <input type="checkbox" class="task_check">
+                <div class="task_details">
+                    <input type="text" class="task_title" placeholder="What is your task?">
+                    <input type="text" class="task_description" placeholder="Write your task here.">
+                    <div class="date-priority">
+                        <input type="date" class="date">
+                        <select class="priority_select">
+                            <option value="high">High</option>
+                            <option value="mid">Medium</option>
+                            <option value="low" selected>Low</option>
+                        </select>
+                    </div>
+                    <h4></h4>
+                </div>
+            </li>
+            <li id="task_4" class="task low">
+                <input type="checkbox" class="task_check">
+                <div class="task_details">
+                    <input type="text" class="task_title" placeholder="What is your task?">
+                    <input type="text" class="task_description" placeholder="Write your task here.">
+                    <div class="date-priority">
+                        <input type="date" class="date">
+                        <select class="priority_select">
+                            <option value="high">High</option>
+                            <option value="mid">Medium</option>
+                            <option value="low" selected>Low</option>
+                        </select>
+                    </div>
+                    <h4></h4>
+                </div>
+            </li>
+        </ul>
+        <button type="button" id="add-btn">+ Add Task</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
